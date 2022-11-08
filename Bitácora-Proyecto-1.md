@@ -1,1 +1,1 @@
-Welcome to the proyecto_2022 wiki!
+En esta primera sesión nos enfocamos en programar lo necesario para en un futuro poder aplicar Imitation Learning 
