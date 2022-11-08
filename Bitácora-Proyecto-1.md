@@ -1,6 +1,6 @@
 En esta primera sesión nos enfocamos en programar lo necesario para en un futuro poder aplicar Imitation Learning a nuestro Duckiebot. Para ello creamos el código 'fotometro.py' el cual nos entrega las velocidades de nuestro robot en todo tiempo.
 
-'''``````
+'''
 class Template(object):
 	def __init__(self, args):
 		super(Template, self).__init__()
@@ -18,4 +18,4 @@ class Template(object):
                 #Se escribe la imagen en la caperta del path
                 cv2.imwrite("imagen.jpg", cv2.cvtColor(image, cv2.COLOR_RGB2BGR))
                 #cv2.imwrite(os.path.join(path,"img{}.jpg".format(i)), cv2.cvtColor(image, cv2.COLOR_RGB2BGR))
-'''````      
+'''     
