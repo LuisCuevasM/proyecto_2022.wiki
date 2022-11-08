@@ -58,4 +58,4 @@ Primera foto tomada por DuckieTesla:
 
 ![](https://raw.githubusercontent.com/LuisCuevasM/desafios_2022/main/src/fotos/BItacora.jpg)
 
-Los siguientes pasos en el desarrollo del proyecto son terminar fotómetro.py para que saque fotos con la misma frecuencia que se guardan las velocidades. Y crear un archivo que etiquete las fotos  
+Los siguientes pasos en el desarrollo del proyecto son terminar fotómetro.py para que saque fotos con la misma frecuencia que se guardan las velocidades. Y crear un archivo que etiquete las fotos.
