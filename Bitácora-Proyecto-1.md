@@ -21,4 +21,6 @@ class Template(object):
 ````
 
 Primera foto tomada por DuckieTesla:
+
+
 ![](https://raw.githubusercontent.com/LuisCuevasM/desafios_2022/main/src/fotos/BItacora.jpg)
