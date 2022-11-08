@@ -1,5 +1,39 @@
 En esta primera sesión nos enfocamos en programar lo necesario para en un futuro poder aplicar Imitation Learning a nuestro Duckiebot. Para ello creamos el código 'fotometro.py' el cual nos entrega las velocidades de nuestro robot en todo tiempo en un archivo de texto y además toma foto en cada instante.
+````
+class Template(object):
+	def __init__(self, args):
+		super(Template, self).__init__()
+		self.args = args
+		self.sub = rospy.Subscriber("/duckiebot/joy" , Joy, self.callback)
+		self.publi = rospy.Publisher("duckiebot/wheels_driver_node/car_cmd", Twist2DStamped, queue_size = "x")
+		self.twist = Twist2DStamped()
 
+
+	#def publicar(self, msg):
+		#self.publi.publish(msg)
+
+	def callback(self,msg):
+		a = msg.buttons[1]
+		y = msg.axes[1]
+                x = msg.axes[0]
+                z = msg.axes[3]
+                lista = [y,x,z]
+		print(y, x, z)
+		self.twist.omega = z*-10
+		self.twist.v = y 
+		
+		if a == 1:
+			self.twist.omega = 0
+			self.twist.v = 0 
+
+		self.publi.publish(self.twist)
+		
+         	#Se genera un archivo de texto para guardar velocidades
+        	archivo = open("vel.txt", "a") 		
+         	archivo.write( str(y) +',' +str(x) +','+ str(z) + '\n' ) 
+		archivo.close()
+````
+y además toma foto en cada instante.
 ````
 class Template(object):
 	def __init__(self, args):
