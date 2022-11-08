@@ -1,4 +1,4 @@
-En esta primera sesión nos enfocamos en programar lo necesario para en un futuro poder aplicar Imitation Learning a nuestro Duckiebot. Para ello creamos el código 'fotometro.py' el cual nos entrega las velocidades de nuestro robot en todo tiempo en un archivo de texto y además toma foto en cada instante.
+En esta primera sesión nos enfocamos en programar lo necesario para en un futuro poder aplicar Imitation Learning a nuestro Duckiebot. Para ello creamos el código 'velocidades.py' el cual nos entrega las velocidades de nuestro robot en todo tiempo en un archivo de texto 
 ````
 class Template(object):
 	def __init__(self, args):
@@ -33,7 +33,7 @@ class Template(object):
          	archivo.write( str(y) +',' +str(x) +','+ str(z) + '\n' ) 
 		archivo.close()
 ````
-y además toma foto en cada instante.
+y además creamos fotometro.py que toma foto en cada instante.
 ````
 class Template(object):
 	def __init__(self, args):
