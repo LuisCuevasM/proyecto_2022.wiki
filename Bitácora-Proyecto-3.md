@@ -1,0 +1,1 @@
+En este tercer día de avances en el proyecto fue enfocado en la creación de la red neuronal que fue construida con ayuda de los tutores del proyecto y basada en un proyecto anterior que enfrentan el mismo problema 
