@@ -1,1 +1,2 @@
-a
+En esta cuarta sesión, nos dedicamos a terminar bien la red neuronal para poder entrenar a nuestro DuckieBot, en el camino tuvimos un par de dificultades pues no pudimos utilizar este código dentro del DuckieBot por problemas con _______________, por lo que con la ayuda de los auxs logramos conectar el Duckie con el pc para realizar el entrenamiento con el computador.
+Con la red terminada, subimos los datos de entrenamiento a Google Colab y entrenamos el robot ahí pues resulta mas rápido, terminando así esta sesión con nuestro robot habiendo entrenado por primera vez.
